@@ -1,0 +1,14 @@
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\bin\Debug\net8.0\CourierService.exe
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\bin\Debug\net8.0\CourierService.deps.json
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\bin\Debug\net8.0\CourierService.runtimeconfig.json
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\bin\Debug\net8.0\CourierService.dll
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\bin\Debug\net8.0\CourierService.pdb
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\obj\Debug\net8.0\CourierService.GeneratedMSBuildEditorConfig.editorconfig
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\obj\Debug\net8.0\CourierService.AssemblyInfoInputs.cache
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\obj\Debug\net8.0\CourierService.AssemblyInfo.cs
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\obj\Debug\net8.0\CourierService.csproj.CoreCompileInputs.cache
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\obj\Debug\net8.0\CourierService.dll
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\obj\Debug\net8.0\refint\CourierService.dll
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\obj\Debug\net8.0\CourierService.pdb
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\obj\Debug\net8.0\CourierService.genruntimeconfig.cache
+D:\UserData\ \Documents\CourierServiceSolution_SOLID\CourierService\obj\Debug\net8.0\ref\CourierService.dll
